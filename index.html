@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Travel Image Gallery</h1>
+    <div class="buttons">
+      <button onclick="filterImages('all')">All</button>
+      <button onclick="filterImages('nature')">Nature</button>
+      <button onclick="filterImages('city')">City</button>
+      <button onclick="filterImages('food')">Food</button>
+    </div>
+
+    <div class="gallery">
+      <img src="nature.webp" alt="" class="image nature" />
+      <img src="city.jpg" alt="" class="image city" />
+      <img src="food.jpg" alt="" class="image food" />
+      <img src="nature2.jpg" alt="" class="image nature" />
+      <img src="city2.avif" alt="" class="image city" />
+      <img src="food2.webp" alt="" class="image food" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
